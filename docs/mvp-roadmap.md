@@ -10,7 +10,7 @@
 - Judicial-style report generation.
 - Visual analytics dashboard.
 
-Status: implemented in this workspace.
+Status: implemented.
 
 ## Phase 2: Persistence and Collaboration
 
