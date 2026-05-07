@@ -1,0 +1,1 @@
+"""VeriDict FastAPI application package."""

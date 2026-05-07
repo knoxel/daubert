@@ -1,0 +1,91 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 42 28% 96%;
+  --foreground: 219 34% 13%;
+  --muted: 214 20% 91%;
+  --muted-foreground: 216 12% 38%;
+  --border: 216 18% 80%;
+  --panel: 45 26% 99%;
+  --primary: 219 44% 18%;
+  --primary-foreground: 0 0% 100%;
+  --accent: 44 46% 37%;
+  --accent-foreground: 0 0% 100%;
+  --caution: 39 61% 43%;
+  --danger: 356 54% 43%;
+  --success: 148 35% 34%;
+}
+
+.dark {
+  --background: 221 23% 10%;
+  --foreground: 42 24% 91%;
+  --muted: 220 17% 17%;
+  --muted-foreground: 216 13% 70%;
+  --border: 219 17% 25%;
+  --panel: 221 20% 13%;
+  --primary: 43 25% 88%;
+  --primary-foreground: 220 25% 9%;
+  --accent: 43 46% 58%;
+  --accent-foreground: 220 25% 9%;
+  --caution: 40 63% 57%;
+  --danger: 356 55% 60%;
+  --success: 148 34% 54%;
+}
+
+* {
+  border-color: hsl(var(--border));
+}
+
+html {
+  color-scheme: light;
+}
+
+html.dark {
+  color-scheme: dark;
+}
+
+body {
+  min-height: 100vh;
+  background:
+    linear-gradient(180deg, hsl(var(--background)), hsl(var(--muted) / 0.44)),
+    hsl(var(--background));
+  color: hsl(var(--foreground));
+  font-family: "Aptos", "Segoe UI", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  letter-spacing: 0;
+}
+
+h1,
+h2,
+h3,
+.font-serif-display {
+  font-family: "Iowan Old Style", "Charter", "Georgia", serif;
+}
+
+::selection {
+  background: hsl(var(--accent) / 0.2);
+}
+
+.legal-grid {
+  background-image:
+    linear-gradient(hsl(var(--border) / 0.36) 1px, transparent 1px),
+    linear-gradient(90deg, hsl(var(--border) / 0.28) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+.document-paper {
+  background:
+    linear-gradient(90deg, hsl(var(--danger) / 0.28) 0 1px, transparent 1px 100%) 34px 0 / 1px 100% no-repeat,
+    linear-gradient(hsl(var(--border) / 0.3) 1px, transparent 1px) 0 55px / 100% 34px,
+    hsl(var(--panel));
+}
+
+.small-caps {
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.focus-ring {
+  @apply focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-background;
+}
